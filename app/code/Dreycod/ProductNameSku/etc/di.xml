@@ -3,6 +3,7 @@
         xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
     <type name="Magento\Catalog\Model\ResourceModel\Product">
         <plugin name="dreycod_append_sku_to_name"
-                type="Dreycod\ProductNameSku\Plugin\AppendSkuToName"/>
+                type="Dreycod\ProductNameSku\Plugin\AppendSkuToName"
+                disabled="true"/>
     </type>
 </config>
