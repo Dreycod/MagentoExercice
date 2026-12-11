@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="general">
+            <group id="environment_banner" translate="label" sortOrder="1000" showInDefault="1">
+                <label>Environment Banner</label>
+                <field id="environment" translate="label comment" type="select" sortOrder="10" showInDefault="1">
+                    <label>Environment</label>
+                    <source_model>Dreycod\EnvironmentBanner\Model\Config\Source\Environment</source_model>
+                    <comment>Set it per server with: bin/magento config:set --lock-env general/environment_banner/environment local</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

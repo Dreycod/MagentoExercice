@@ -1,0 +1,8 @@
+<?php
+/** @var \Dreycod\EnvironmentBanner\Block\Banner $block */
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<div class="dreycod-environment-banner"
+     style="position: relative; z-index: 1000; padding: 4px 8px; background: <?= $escaper->escapeHtmlAttr($block->getColor()) ?>; color: #fff; font: 600 12px/16px sans-serif; letter-spacing: .08em; text-align: center; text-transform: uppercase;">
+    <?= $escaper->escapeHtml(__('%1 environment', $block->getEnvironment())) ?>
+</div>
