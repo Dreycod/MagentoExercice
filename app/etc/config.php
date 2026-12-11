@@ -365,6 +365,7 @@ return [
         'Dreycod_EnvironmentBanner' => 1,
         'Dreycod_ExportStoreFilter' => 1,
         'Dreycod_ProductSetup' => 1,
+        'Dreycod_ProductGraphQl' => 1,
         'Dreycod_ProductInfoCommand' => 1,
         'Dreycod_ProductNameSku' => 1,
         'Dreycod_ProductNameSkuObserver' => 1,

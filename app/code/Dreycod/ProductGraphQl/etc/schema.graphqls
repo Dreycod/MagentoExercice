@@ -1,0 +1,14 @@
+type Query {
+    dreycodProductInfo(
+        sku: String! @doc(description: "SKU of the product to return.")
+    ): DreycodProductInfo
+        @resolver(class: "Dreycod\\ProductGraphQl\\Model\\Resolver\\ProductInfo")
+        @doc(description: "Return basic information about a product.")
+}
+
+type DreycodProductInfo @doc(description: "Basic information about a product.") {
+    sku: String @doc(description: "Product SKU.")
+    name: String @doc(description: "Product name.")
+    price: Float @doc(description: "Product price.")
+    is_specific: Boolean @doc(description: "Value of the is_specific attribute.")
+}
